@@ -5,13 +5,13 @@
 class Renmy < Formula
   desc "Local Apex test runner for Salesforce developers"
   homepage "https://renmy.net"
-  version "1.68.2"
+  version "1.68.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.2/renmy_1.68.2_darwin_amd64.tar.gz"
-      sha256 "fdd72cc6383a3a45c6015f4ba8ff980afd498259c581620aae533cda72769bdc"
+      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.3/renmy_1.68.3_darwin_amd64.tar.gz"
+      sha256 "4e66b3022d6d9bc0a45ad697fb1a6bd4c0ba020b19b4df7920739ac88f9e131f"
 
       define_method(:install) do
         bin.install "renmy"
@@ -19,8 +19,8 @@ class Renmy < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.2/renmy_1.68.2_darwin_arm64.tar.gz"
-      sha256 "c4b1a6a9271f42f2b2611853f50e640133cd8d06f7d6653455a24c10b94ca4c9"
+      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.3/renmy_1.68.3_darwin_arm64.tar.gz"
+      sha256 "230e3399fde21b83cad82ef467ebeb90c675726c50c42f40debc9d84cf937ff6"
 
       define_method(:install) do
         bin.install "renmy"
@@ -31,16 +31,16 @@ class Renmy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.2/renmy_1.68.2_linux_amd64.tar.gz"
-      sha256 "838ef23a9db6dfa4ee28942cfd7a44fc5706742296f5897fed8a84f6d2ae5095"
+      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.3/renmy_1.68.3_linux_amd64.tar.gz"
+      sha256 "58d37b6787ec421901eda663490501578e4351b74ef2610f2071f7bd95878f08"
       define_method(:install) do
         bin.install "renmy"
         bin.install_symlink bin/"renmy" => "nimbus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.2/renmy_1.68.2_linux_arm64.tar.gz"
-      sha256 "721f06becebfc372b941ad4413196e7671381caf419680b2c051b68d5e259538"
+      url "https://github.com/renmy-solutions/renmy/releases/download/v1.68.3/renmy_1.68.3_linux_arm64.tar.gz"
+      sha256 "e1da37d81d7ef85b2bc32d3e07694b12567b95e270e1ea4e7c5348b082ec6990"
       define_method(:install) do
         bin.install "renmy"
         bin.install_symlink bin/"renmy" => "nimbus"
